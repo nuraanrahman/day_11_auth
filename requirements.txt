@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+openai
+python-dotenv
+slowapi
+python-jose[cryptography]
+bcrypt
+python-multipart
